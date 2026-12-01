@@ -6,6 +6,7 @@ and ISO/IEC 42001 Annex A. It ships as a validated JSON dataset, generated Markd
 a dependency-free Python CLI and library.
 
 [![CI](https://github.com/rajyavardhan01/aixwalk/actions/workflows/ci.yml/badge.svg)](https://github.com/rajyavardhan01/aixwalk/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/aixwalk.svg)](https://pypi.org/project/aixwalk/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
@@ -42,7 +43,7 @@ Each category records:
 ## Quickstart
 
 ```sh
-pip install git+https://github.com/rajyavardhan01/aixwalk
+pip install aixwalk
 # or, from a clone, with no install at all:
 PYTHONPATH=src python -m aixwalk list
 ```
