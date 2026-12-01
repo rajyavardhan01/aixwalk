@@ -7,13 +7,13 @@ a dependency-free Python CLI and library.
 
 [![CI](https://github.com/rajyavardhan01/aixwalk/actions/workflows/ci.yml/badge.svg)](https://github.com/rajyavardhan01/aixwalk/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/aixwalk.svg)](https://pypi.org/project/aixwalk/)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/rajyavardhan01/aixwalk/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
-<p align="center"><img src="docs/demo.svg" alt="aixwalk showing one category's mappings and a reverse lookup" width="860"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/rajyavardhan01/aixwalk/main/docs/demo.svg" alt="aixwalk showing one category's mappings and a reverse lookup" width="860"></p>
 
-> Status: alpha (v0.1.0). The mappings are reviewed by hand. Corrections are welcome — see
-> [CONTRIBUTING.md](CONTRIBUTING.md).
+> Status: alpha (v0.1.1). The mappings are reviewed by hand. Corrections are welcome — see
+> [CONTRIBUTING.md](https://github.com/rajyavardhan01/aixwalk/blob/main/CONTRIBUTING.md).
 
 ## Why
 
@@ -28,10 +28,10 @@ silently drift from the frameworks it cites.
 
 | | |
 |---|---|
-| [`CROSSWALK.md`](CROSSWALK.md) | Human-readable table plus one section per category |
-| [`crosswalk.csv`](crosswalk.csv) | Spreadsheet-friendly export |
-| [`src/aixwalk/data/crosswalk.json`](src/aixwalk/data/crosswalk.json) | Canonical dataset |
-| [`src/aixwalk/data/frameworks/`](src/aixwalk/data/frameworks) | Reference IDs and titles for each framework (ATLAS v2026.11: 235 techniques; NIST AI RMF: 72 subcategories) |
+| [`CROSSWALK.md`](https://github.com/rajyavardhan01/aixwalk/blob/main/CROSSWALK.md) | Human-readable table plus one section per category |
+| [`crosswalk.csv`](https://github.com/rajyavardhan01/aixwalk/blob/main/crosswalk.csv) | Spreadsheet-friendly export |
+| [`src/aixwalk/data/crosswalk.json`](https://github.com/rajyavardhan01/aixwalk/blob/main/src/aixwalk/data/crosswalk.json) | Canonical dataset |
+| [`src/aixwalk/data/frameworks/`](https://github.com/rajyavardhan01/aixwalk/blob/main/src/aixwalk/data/frameworks) | Reference IDs and titles for each framework (ATLAS v2026.11: 235 techniques; NIST AI RMF: 72 subcategories) |
 
 Each category records:
 - the lifecycle stages it affects (data, training, artifact, deployment, inference, agent, supply chain);
@@ -109,7 +109,7 @@ breakdown in *Adversarial Simulation and Resilience Engineering for Enterprise A
 (Table 1: attack category, target phase, persistence, detection difficulty; Table 2: system
 components by layer). The supply-chain categories follow the upstream/downstream threat
 analysis in *Securing the Intelligent Software Supply Chain*. Agent-specific categories were
-added to cover the OWASP Agentic Top 10. See [docs/methodology.md](docs/methodology.md).
+added to cover the OWASP Agentic Top 10. See [docs/methodology.md](https://github.com/rajyavardhan01/aixwalk/blob/main/docs/methodology.md).
 
 Mapping principles:
 1. Map to the most specific identifier that genuinely applies. Parent ATLAS techniques are
@@ -127,9 +127,9 @@ Mapping principles:
 
 ## License and citation
 
-Code and original data are licensed under [Apache-2.0](LICENSE). Third-party reference data is
-attributed in [NOTICE](NOTICE). If you use aixwalk in research, please cite it using
-[CITATION.cff](CITATION.cff) together with:
+Code and original data are licensed under [Apache-2.0](https://github.com/rajyavardhan01/aixwalk/blob/main/LICENSE). Third-party reference data is
+attributed in [NOTICE](https://github.com/rajyavardhan01/aixwalk/blob/main/NOTICE). If you use aixwalk in research, please cite it using
+[CITATION.cff](https://github.com/rajyavardhan01/aixwalk/blob/main/CITATION.cff) together with:
 
 - R. Handa, "Adversarial Simulation and Resilience Engineering for Enterprise AI Systems,"
   *International Journal of Computational and Experimental Science and Engineering*, 11(4),

@@ -12,7 +12,7 @@ body:
     attributes:
       label: aixwalk version
       description: Output of `aixwalk --version`
-      placeholder: "aixwalk 0.1.0"
+      placeholder: "aixwalk 0.1.1"
     validations:
       required: true
   - type: input
