@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-01
+
 ### Changed
 
 - CI installs its tools from hash-pinned requirement files; GitHub Actions are pinned by commit; CodeQL scanning added.
@@ -29,6 +31,7 @@ All notable changes to this project are documented here. The format follows
 - Python API: `aixwalk.categories()`, `aixwalk.get()`, `aixwalk.lookup()`, `aixwalk.framework()`.
 - Generated `CROSSWALK.md` and `crosswalk.csv`.
 
-[Unreleased]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/rajyavardhan01/aixwalk/releases/tag/v0.1.0
