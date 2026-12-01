@@ -9,6 +9,8 @@ a dependency-free Python CLI and library.
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
+<p align="center"><img src="docs/demo.svg" alt="aixwalk showing one category's mappings and a reverse lookup" width="860"></p>
+
 > Status: alpha (v0.1.0). The mappings are reviewed by hand. Corrections are welcome — see
 > [CONTRIBUTING.md](CONTRIBUTING.md).
 
