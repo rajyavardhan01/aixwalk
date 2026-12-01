@@ -1,0 +1,44 @@
+{
+  "title": "aixwalk: a crosswalk between AI security frameworks",
+  "description": "A validated dataset and dependency-free CLI that maps 24 AI security threat categories to the OWASP Top 10 for LLM Applications 2025, the OWASP Top 10 for Agentic Applications 2026, MITRE ATLAS, the NIST AI Risk Management Framework 1.0 and ISO/IEC 42001 Annex A. The category model follows the attack taxonomy and infrastructure layers of the author's article on adversarial simulation for enterprise AI systems and the supply-chain threat analysis of the author's article on the intelligent software supply chain.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Handa, Rajyavardhan",
+      "orcid": "0000-0002-5247-7880"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "AI security",
+    "OWASP",
+    "MITRE ATLAS",
+    "NIST AI RMF",
+    "ISO/IEC 42001",
+    "threat modeling"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.22399/ijcesen.4413",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48047/jocaaa.2025.34.12.06",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://pypi.org/project/aixwalk/",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "references": [
+    "R. Handa, \"Adversarial Simulation and Resilience Engineering for Enterprise AI Systems,\" International Journal of Computational and Experimental Science and Engineering, 11(4), 9288-9294, 2025. doi:10.22399/ijcesen.4413",
+    "R. Handa, \"Securing the Intelligent Software Supply Chain: Vulnerability Detection and Exploit Pathways in AI-Integrated Systems,\" Journal of Computational Analysis and Applications, 34(12), 46-56, 2025. doi:10.48047/jocaaa.2025.34.12.06"
+  ]
+}
