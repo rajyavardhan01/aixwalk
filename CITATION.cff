@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this dataset or software, please cite it as below."
+type: software
+title: "aixwalk: a crosswalk between AI security frameworks"
+version: 0.1.0
+date-released: 2026-11-30
+license: Apache-2.0
+repository-code: "https://github.com/rajyavardhan01/aixwalk"
+keywords:
+  - AI security
+  - OWASP
+  - MITRE ATLAS
+  - NIST AI RMF
+  - ISO/IEC 42001
+authors:
+  - family-names: Handa
+    given-names: Rajyavardhan
+    orcid: "https://orcid.org/0000-0002-5247-7880"
+references:
+  - type: article
+    title: "Adversarial Simulation and Resilience Engineering for Enterprise AI Systems"
+    authors:
+      - family-names: Handa
+        given-names: Rajyavardhan
+    journal: "International Journal of Computational and Experimental Science and Engineering"
+    volume: 11
+    issue: 4
+    start: 9288
+    end: 9294
+    year: 2025
+    doi: 10.22399/ijcesen.4413
+  - type: article
+    title: "Securing the Intelligent Software Supply Chain: Vulnerability Detection and Exploit Pathways in AI-Integrated Systems"
+    authors:
+      - family-names: Handa
+        given-names: Rajyavardhan
+    journal: "Journal of Computational Analysis and Applications"
+    volume: 34
+    issue: 12
+    start: 46
+    end: 56
+    year: 2025
+    doi: 10.48047/jocaaa.2025.34.12.06

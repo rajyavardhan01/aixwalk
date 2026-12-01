@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [0.1.0] - 2026-11-30
+
+### Added
+- 24 AI security categories (`AIX-01` to `AIX-24`) mapped to OWASP Top 10 for LLM
+  Applications 2025, OWASP Top 10 for Agentic Applications 2026, MITRE ATLAS (v2026.11),
+  NIST AI RMF 1.0 and ISO/IEC 42001 Annex A control groups, plus CWE where meaningful.
+- Bundled reference data for every framework so each mapped identifier is validated.
+- `aixwalk` CLI: `list`, `show`, `lookup` (reverse lookup), `frameworks`, `export` (md/csv/json).
+- Python API: `aixwalk.categories()`, `aixwalk.get()`, `aixwalk.lookup()`, `aixwalk.framework()`.
+- Generated `CROSSWALK.md` and `crosswalk.csv`.
+
+[0.1.0]: https://github.com/rajyavardhan01/aixwalk/releases/tag/v0.1.0

@@ -1,0 +1,25 @@
+id,name,lifecycle,adversarial_category,layers,owasp_llm,owasp_agentic,mitre_atlas,nist_ai_rmf,iso_42001,cwe
+AIX-01,Direct prompt injection,inference,prompt_manipulation,serving,LLM01:2025,ASI01:2026,AML.T0051;AML.T0051.000;AML.T0065;AML.T0068,MEASURE 2.7;MEASURE 2.4;MANAGE 4.1,A.6,CWE-77
+AIX-02,Indirect prompt injection and goal hijack,inference;agent,prompt_manipulation,ingestion;serving;orchestration,LLM01:2025,ASI01:2026,AML.T0051.001;AML.T0051.002;AML.T0066;AML.T0093,MEASURE 2.7;MAP 4.1;MANAGE 4.1,A.6;A.7,CWE-77
+AIX-03,Jailbreak and safety-guardrail bypass,inference,prompt_manipulation,serving,LLM01:2025,,AML.T0054;AML.T0068,MEASURE 2.6;MEASURE 2.7,A.6,
+AIX-04,System prompt leakage,inference,prompt_manipulation,serving,LLM07:2025,,AML.T0069;AML.T0069.001;AML.T0069.002;AML.T0085.003,MEASURE 2.7,A.6,CWE-200
+AIX-05,Sensitive information disclosure,inference;training,prompt_manipulation,serving;model,LLM02:2025,,AML.T0137.003;AML.T0024;AML.T0085,MEASURE 2.10;MEASURE 2.7,A.7;A.6,CWE-200;CWE-359
+AIX-06,Privacy inference: membership inference and model inversion,inference;training,,model;serving,LLM02:2025,,AML.T0137;AML.T0137.000;AML.T0137.001;AML.T0137.002,MEASURE 2.10;MAP 5.1,A.5;A.7,CWE-359
+AIX-07,Model evasion with adversarial inputs,inference,model_evasion,model;serving,,,AML.T0015;AML.T0043;AML.T0043.000;AML.T0043.001;AML.T0043.002;AML.T0043.003,MEASURE 2.7;MEASURE 2.5,A.6,
+AIX-08,Training and fine-tuning data poisoning,data;training,data_poisoning,ingestion;processing,LLM04:2025,,AML.T0020;AML.T0147;AML.T0147.000;AML.T0115.000;AML.T0010.002,MAP 4.1;MEASURE 2.7;MANAGE 3.1,A.7,CWE-1039
+AIX-09,Model backdoors and artifact tampering,training;artifact;supply_chain,data_poisoning,model,LLM04:2025;LLM03:2025,,AML.T0018;AML.T0018.000;AML.T0018.001;AML.T0018.003;AML.T0043.004;AML.T0147.002,MEASURE 2.7;MANAGE 3.2,A.6;A.10,CWE-506
+AIX-10,AI supply-chain compromise,supply_chain;artifact;data,,model;ingestion,LLM03:2025,ASI04:2026,AML.T0010;AML.T0010.001;AML.T0010.002;AML.T0010.003;AML.T0010.004;AML.T0115.001;AML.T0109;AML.T0111,GOVERN 6.1;GOVERN 6.2;MAP 4.1;MAP 4.2;MANAGE 3.1;MANAGE 3.2,A.10;A.7,CWE-1357;CWE-494
+AIX-11,Unsafe model serialization,artifact;supply_chain,,model;serving,LLM03:2025,ASI04:2026,AML.T0011.000;AML.T0148,MAP 4.2;MANAGE 3.2;MEASURE 2.7,A.10;A.6,CWE-502
+AIX-12,RAG and vector-store poisoning,data;inference,data_poisoning,ingestion;serving,LLM08:2025,ASI06:2026,AML.T0070;AML.T0071;AML.T0066;AML.T0064;AML.T0085.000,MEASURE 2.7;MAP 4.1,A.7,
+AIX-13,Improper output handling,inference;deployment,prompt_manipulation,serving,LLM05:2025,,AML.T0136;AML.T0131,MEASURE 2.7,A.6,CWE-79;CWE-94;CWE-116
+AIX-14,Excessive agency and tool misuse,agent,multi_vector,orchestration,LLM06:2025,ASI02:2026,AML.T0053;AML.T0086;AML.T0101,GOVERN 3.2;MAP 3.5;MANAGE 2.4;MEASURE 2.7,A.9;A.6,CWE-250;CWE-862
+AIX-15,Agent identity and privilege abuse,agent,,orchestration,LLM06:2025,ASI03:2026,AML.T0083;AML.T0098;AML.T0055,GOVERN 3.2;MAP 4.2,A.9;A.6,CWE-269;CWE-522
+AIX-16,Poisoned agent tools and plugins,supply_chain;agent,,orchestration,LLM03:2025,ASI04:2026,AML.T0010.005;AML.T0011.002;AML.T0110;AML.T0115.002;AML.T0099,GOVERN 6.1;MAP 4.1;MANAGE 3.1,A.10,CWE-1357
+AIX-17,Unexpected code execution through agents,agent;inference,multi_vector,orchestration;serving,LLM05:2025,ASI05:2026,AML.T0050,MEASURE 2.7;MANAGE 2.4,A.6,CWE-94;CWE-78
+AIX-18,Memory and context poisoning,agent,data_poisoning,orchestration,,ASI06:2026,AML.T0080;AML.T0080.000;AML.T0080.001;AML.T0092;AML.T0085.002,MEASURE 2.7;MEASURE 2.4,A.6,
+AIX-19,Insecure inter-agent communication,agent,multi_vector,orchestration,,ASI07:2026,AML.T0118;AML.T0118.000;AML.T0118.001;AML.T0143,MEASURE 2.7;MAP 4.2,A.6,CWE-345
+AIX-20,Cascading failures and multi-vector attack chains,data;training;inference;agent,multi_vector,ingestion;processing;model;serving;orchestration,,ASI08:2026,AML.T0143;AML.T0061,MEASURE 3.1;MANAGE 2.3;MANAGE 2.4,A.6,
+AIX-21,Misinformation and human-agent trust exploitation,inference;agent,,serving;orchestration,LLM09:2025,ASI09:2026,AML.T0060;AML.T0062;AML.T0130;AML.T0048.003,MAP 2.2;MEASURE 2.5;MEASURE 2.9;GOVERN 3.2,A.8;A.9,
+AIX-22,Rogue and misconfigured agents,agent;deployment,,orchestration;observability,,ASI10:2026,AML.T0081;AML.T0103,MANAGE 2.4;MEASURE 2.4;GOVERN 1.7,A.6;A.9,
+AIX-23,Model extraction and replication,inference;artifact,,serving;model,LLM10:2025,,AML.T0005;AML.T0005.001;AML.T0048.004;AML.T0024,MEASURE 2.7;GOVERN 6.1,A.6,
+AIX-24,Resource exhaustion,inference;agent,,serving;orchestration,LLM10:2025,,AML.T0029;AML.T0034;AML.T0034.000;AML.T0034.001;AML.T0034.002;AML.T0046,MEASURE 2.7;MANAGE 2.4,A.6,CWE-400;CWE-770
