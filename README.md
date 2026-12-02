@@ -7,6 +7,8 @@ a dependency-free Python CLI and library.
 
 [![CI](https://github.com/rajyavardhan01/aixwalk/actions/workflows/ci.yml/badge.svg)](https://github.com/rajyavardhan01/aixwalk/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/aixwalk.svg)](https://pypi.org/project/aixwalk/)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/rajyavardhan01/aixwalk/badge)](https://scorecard.dev/viewer/?uri=github.com/rajyavardhan01/aixwalk)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17380/badge)](https://www.bestpractices.dev/projects/17380)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/rajyavardhan01/aixwalk/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
