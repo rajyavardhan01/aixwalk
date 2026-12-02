@@ -14,7 +14,7 @@ a dependency-free Python CLI and library.
 
 <p align="center"><img src="https://raw.githubusercontent.com/rajyavardhan01/aixwalk/main/docs/demo.svg" alt="aixwalk showing one category's mappings and a reverse lookup" width="860"></p>
 
-> Status: alpha (v0.1.3). The mappings are reviewed by hand. Corrections are welcome — see
+> Status: alpha (v0.1.4). The mappings are reviewed by hand. Corrections are welcome — see
 > [CONTRIBUTING.md](https://github.com/rajyavardhan01/aixwalk/blob/main/CONTRIBUTING.md).
 
 ## Why

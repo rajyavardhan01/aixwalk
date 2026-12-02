@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-02
+
+### Fixed
+
+- Correct ORCID iD in the citation and Zenodo metadata.
+
 ## [0.1.3] - 2026-12-01
 
 ### Added
@@ -37,7 +43,8 @@ All notable changes to this project are documented here. The format follows
 - Python API: `aixwalk.categories()`, `aixwalk.get()`, `aixwalk.lookup()`, `aixwalk.framework()`.
 - Generated `CROSSWALK.md` and `crosswalk.csv`.
 
-[Unreleased]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/rajyavardhan01/aixwalk/compare/v0.1.0...v0.1.1
