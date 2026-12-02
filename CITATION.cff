@@ -3,6 +3,7 @@ message: "If you use this dataset or software, please cite it as below."
 type: software
 title: "aixwalk: a crosswalk between AI security frameworks"
 version: 0.1.4
+doi: 10.5281/zenodo.24743368
 date-released: 2026-12-02
 license: Apache-2.0
 repository-code: "https://github.com/rajyavardhan01/aixwalk"

@@ -11,6 +11,7 @@ a dependency-free Python CLI and library.
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17380/badge)](https://www.bestpractices.dev/projects/17380)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/rajyavardhan01/aixwalk/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24743368.svg)](https://doi.org/10.5281/zenodo.24743368)
 
 <p align="center"><img src="https://raw.githubusercontent.com/rajyavardhan01/aixwalk/main/docs/demo.svg" alt="aixwalk showing one category's mappings and a reverse lookup" width="860"></p>
 
@@ -128,6 +129,9 @@ Mapping principles:
 - JSON Schema for the dataset, plus a STIX bundle export
 
 ## License and citation
+
+
+Software DOI (all versions): [10.5281/zenodo.24743368](https://doi.org/10.5281/zenodo.24743368), archived on Zenodo and linked to the article(s) below. GitHub's **Cite this repository** button uses [CITATION.cff](https://github.com/rajyavardhan01/aixwalk/blob/main/CITATION.cff).
 
 Code and original data are licensed under [Apache-2.0](https://github.com/rajyavardhan01/aixwalk/blob/main/LICENSE). Third-party reference data is
 attributed in [NOTICE](https://github.com/rajyavardhan01/aixwalk/blob/main/NOTICE). If you use aixwalk in research, please cite it using
